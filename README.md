@@ -1,6 +1,6 @@
 # Aleksandar Mićić
 
-**Full-stack engineer — C#/.NET and agentic development** · Java/Spring Boot, Angular, SQL Server, PostgreSQL
+**Full-stack engineer — C#/.NET and agentic development** · Java/Spring Boot, Angular, SQL Server, PostgreSQL\
 Lower Saxony, Germany · [LinkedIn](https://www.linkedin.com/in/aleksandar-micic-19926441/) · Serbian · German · English
 
 I build business software the way it is checked: decisions written down, numbers
@@ -10,7 +10,7 @@ measurements and review.
 
 ## Projects
 
-**[WorkPlan Studio](https://github.com/aco993/WorkPlanStudio)** · [live demo](https://aco993.github.io/WorkPlanStudio/)
+**[WorkPlan Studio](https://github.com/aco993/WorkPlanStudio)** · [live demo](https://aco993.github.io/WorkPlanStudio/)\
 Production planning that runs entirely in the browser: Blazor WebAssembly with EF Core
 and SQLite compiled to WebAssembly, a finite-capacity scheduler whose results are checked
 by an independent branch-and-bound solver, the German Working Hours Act as tested rules,
@@ -20,11 +20,11 @@ phone, a hash-pinned Content-Security-Policy, OpenTelemetry in the optional API,
 with NVDA, one-click Codespaces. What the checks caught along the way:
 [CAUGHT.md](https://github.com/aco993/WorkPlanStudio/blob/main/docs/CAUGHT.md).
 
-**[Lotse](https://github.com/aco993/Lotse)**
+**[Lotse](https://github.com/aco993/Lotse)**\
 Adaptive German (B2) learning app — Rasch/Elo skill model, FSRS-5 spaced repetition, an
 AI tutor. ASP.NET Core and Blazor, PWA.
 
-**[flatfit](https://github.com/aco993/flatfit)**
+**[flatfit](https://github.com/aco993/flatfit)**\
 Furnish a flat in 3D with real products by country — fit checks, totals, path-traced
 renders. TypeScript.
 
